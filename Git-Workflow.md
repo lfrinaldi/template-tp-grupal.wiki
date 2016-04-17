@@ -20,3 +20,13 @@ Cambiar al nuevo brach:
 ```sh
 git checkout newfeature
 ```
+
+## Enviar un Pull Request
+
+### Cleaning Up Your Work
+
+Antes de realizar el pull request se tiene que verificar que la rama tenga todos los cambios que tenia la rama origen:
+```sh
+git pull origin ramaOrigen
+```
+En caso de que surgieran conflictos, resolverlos y commitear el merge. Luego realizar el PR en github.
