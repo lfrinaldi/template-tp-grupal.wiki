@@ -23,7 +23,7 @@ git checkout newfeature
 
 ## Enviar un Pull Request
 
-### Cleaning Up Your Work
+### Preparar el branch para el PR
 
 Antes de realizar el pull request se tiene que verificar que la rama tenga todos los cambios que tenia la rama origen:
 ```sh
