@@ -2,7 +2,7 @@
 
 ## Creacion de Branch
 
-Por cada cambio que se desee hacer es importante crear un nuevo feature branch o bugfix (en caso de ser necesario) para que sea mas facil el seguimiento de los cambios.
+Por cada cambio que se desee hacer es importante crear un nuevo feature branch o bugfix (en caso de ser necesario) para que sea mas fácil el seguimiento de los cambios. Por esto, los push a master estaran deshabilitados.
 
 ### Para crear un nuevo brach y empezar a trabajar:
 
