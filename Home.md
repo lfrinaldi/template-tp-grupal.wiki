@@ -4,7 +4,7 @@
 
 Version1 [Diagrama](https://drive.google.com/file/d/0B6TXb5L0Sl_zQlV3TW9EMW5kNjA)
 
-Version2 [Diagrama](https://drive.google.com/file/d/0B6TXb5L0Sl_zNDhDbUJnVGlYc1VYOHdLWkpvb0U1emFBOElF)
+Version2 [Diagrama](https://drive.google.com/file/d/0B2Nalyjx0ecTQVdfWDdKLTRUd1U)
 
 Version3 [Diagrama](https://drive.google.com/file/d/0B6TXb5L0Sl_zN2RyM3RobkNmenc)
 
