@@ -1,6 +1,11 @@
 # Grupo 4 - Wiki
 
-Link [Diagrama](https://drive.google.com/file/d/0B6TXb5L0Sl_zQlV3TW9EMW5kNjA/view?usp=sharing)
+## Diseño
+
+Version1 [Diagrama](https://drive.google.com/file/d/0B6TXb5L0Sl_zQlV3TW9EMW5kNjA)
+Version2 [Diagrama](https://drive.google.com/file/d/0B6TXb5L0Sl_zNDhDbUJnVGlYc1VYOHdLWkpvb0U1emFBOElF)
+Version3 [Diagrama](https://drive.google.com/file/d/0B6TXb5L0Sl_zN2RyM3RobkNmenc)
+Version4 [Diagrama](https://drive.google.com/file/d/0B9dG5K3pduqrT2Z2bW5sMDhzS0k)
 
 ## Start Server
 
