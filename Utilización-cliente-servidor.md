@@ -2,16 +2,28 @@
 
 ### Start Server
 
-Ejecutar el archivo Server.java
-=> Welcome MainServer
-=> Please enter command (type exit to finish server):
+Antes de que un usuario pueda iniciar un juego se debe levantar el servidor:
 
-Ingresar el comando "load game fetch quest"
-=> fetch quest loaded and listening on port 8001
+* Ejecutar el archivo Server.java
+   => Welcome MainServer
+   => Please enter command (type exit to finish server):
+
+* Ingresar el comando "load game <_Nombre del juego_>"
+   => <_Nombre del juego_> loaded and listening on port <_Número de puerto_>
 
 ### Start Client
 
-Ejecutar el archivo Main.java con argumentos "127.0.0.1 8000"
+Una vez el servidor está en ejecución, se pueden levantar cada uno de los clientes:
 
-Ingresar el comando "connect 127.0.0.1:8001"
-=> Welcome to fetch quest
+* Ejecutar el archivo Main.java con argumentos <_Dirección IP_> <_Puerto_>
+
+   Por ejemplo: "127.0.0.1 8000"
+
+* Ingresar el comando:
+   $ connect <_Dirección IP_>:<_Puerto del Juego_>
+
+    Por ejemplo: "connect 127.0.0.1:8001"
+
+   => Welcome to <Nombre del juego>
+
+A partir de este punto el servidor queda a la espera de los mensajes del juego que utiliza el usuario con el objetivo de conseguir la victoria.
