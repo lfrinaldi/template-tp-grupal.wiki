@@ -6,7 +6,6 @@ Una ComplexCondition posee una colección de Conditions y éstas pueden ser de l
 
 * ChildrenSizeEqualsCondition
 * ContainsCondition
-* GameCondition
 * HasAttributeCondition
 * HasChildCondition
 * StateCondition
