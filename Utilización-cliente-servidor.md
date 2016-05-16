@@ -24,6 +24,6 @@ Una vez el servidor está en ejecución, se pueden levantar cada uno de los clie
 
     Por ejemplo: "connect 127.0.0.1:8001"
 
-   => Welcome to <Nombre del juego>
+   => Welcome to <_Nombre del juego_>
 
 A partir de este punto el servidor queda a la espera de los mensajes del juego que utiliza el usuario con el objetivo de conseguir la victoria.
