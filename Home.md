@@ -11,7 +11,7 @@ Version2 [Diagrama](https://drive.google.com/file/d/0B2Nalyjx0ecTQVdfWDdKLTRUd1U
 Version3 [Diagrama](https://drive.google.com/file/d/0B6TXb5L0Sl_zN2RyM3RobkNmenc)
 
 Se generalizan los [objetos](https://github.com/lfrinaldi/template-tp-grupal/wiki/GameObject) y las [acciones](https://github.com/lfrinaldi/template-tp-grupal/wiki/Action).
-El juego tiene un escenario, que es un grafo (formado por el composite de GameObject)
+El [juego](https://github.com/lfrinaldi/template-tp-grupal/wiki/Game) tiene un escenario, que es un grafo (formado por el composite de GameObject)
 El juego tiene una lista de ComplexActions (formadas por implementaciones de SimpleActions)
 
 Version4 [Diagrama](https://drive.google.com/file/d/0B9dG5K3pduqrT2Z2bW5sMDhzS0k)
