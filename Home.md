@@ -14,6 +14,9 @@ Luego el diseño evolucionó al estado actual. Se generalizaron los [objetos](ht
 
 * Versión 4: [Diagrama](https://drive.google.com/file/d/0B9dG5K3pduqrT2Z2bW5sMDhzS0k)
 
+## Inicio de la aplicación
+
+Para iniciar la aplicación es necesario primero levantar el servidor y luego cada usuario podrá conectarse al mismo. En esta [página](https://github.com/lfrinaldi/template-tp-grupal/wiki/https://github.com/lfrinaldi/template-tp-grupal/wiki/Utilizaci%C3%B3n-cliente-servidor) hay un instructivo detallado de cómo realizar el proceso.
 ## Crear un juego nuevo
 
 Para la implementación de un nuevo juego ver el [Análisis del Temple Quest](https://github.com/lfrinaldi/template-tp-grupal/wiki/Analisis-del-Temple-Quest)
