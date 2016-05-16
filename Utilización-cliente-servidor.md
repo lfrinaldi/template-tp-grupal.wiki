@@ -12,7 +12,7 @@ Antes de que un usuario pueda iniciar un juego se debe levantar el servidor:
 
 * Ingresar el comando "load game <_Nombre del juego_>"
 
-   => <_Nombre del juego_> loaded and listening on port <_Número de puerto_>
+   => <_Nombre del juego_> loaded and listening on port <_Puerto del juego_>
 
 ### Start Client
 
@@ -23,7 +23,7 @@ Una vez el servidor está en ejecución, se pueden levantar cada uno de los clie
    Por ejemplo: "127.0.0.1 8000"
 
 * Ingresar el comando:
-   $ connect <_Dirección IP_>:<_Puerto del Juego_>
+   $ connect <_Dirección IP_>:<_Puerto del juego_>
 
     Por ejemplo: "connect 127.0.0.1:8001"
 
