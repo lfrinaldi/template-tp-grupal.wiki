@@ -1,6 +1,4 @@
-## Utilización del servidor y el cliente
-
-### Start Server
+## Start Server
 
 Antes de que un usuario pueda iniciar un juego se debe levantar el servidor:
 
@@ -24,7 +22,7 @@ Se obtiene el mensaje:
 <_Nombre del juego_> loaded and listening on port <_Puerto del juego_>
 ```
 
-### Start Client
+## Start Client
 
 Una vez el servidor está en ejecución, se pueden levantar cada uno de los clientes:
 
