@@ -4,8 +4,8 @@ Cuando se ejecuta el comando execute() a una ComplexAction se itera por cada Sim
 
 Las SimpleAction son de las siguientes clases:
 
-* ChangeAttributeSimpleAction: Cambia el valor de un atributo de un GameObject.
-* GetAttributeSimpleAction: Obtiene el atributo de un GameObject.
-* LookAroundSimpleAction: Obtiene una lista de los objetos de la habitación.
-* MessageSimpleAction: Devuelve un mensaje preestablecido.
-* MoveChildSimpleAction: Cambia el propietario de un GameObject.
+* **ChangeAttributeSimpleAction**: Cambia el valor de un atributo de un GameObject.
+* **GetAttributeSimpleAction**: Obtiene el atributo de un GameObject.
+* **LookAroundSimpleAction**: Obtiene una lista de los objetos de la habitación.
+* **MessageSimpleAction**: Devuelve un mensaje preestablecido.
+* **MoveChildSimpleAction**: Cambia el propietario de un GameObject.
