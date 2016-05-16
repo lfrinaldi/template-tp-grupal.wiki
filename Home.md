@@ -14,6 +14,20 @@ Luego el diseño evolucionó al estado actual. Se generalizaron los [objetos](ht
 
 * Versión 4: [Diagrama](https://drive.google.com/file/d/0B9dG5K3pduqrT2Z2bW5sMDhzS0k)
 
+## Patrones de diseño utilizados
+
+Esta es una lista de los patrones de diseño utilizados para la implementación de la aplicación:
+
+* **Composite Pattern**: Usado en GameObject para modelar las habitaciones, cajas, etc. que poseen una colección de otros GameObject. Usado en Action para modelar la relación ComplexAction - SimpleAction, de modo que una acción específica del juego se ejecute en pasos más simples y abstractos.
+
+* **Specification Pattern**: Usado en las [Conditions](https://github.com/lfrinaldi/template-tp-grupal/wiki/Condition) para modelar las operaciones lógicas necesarias para encadenarlas y así crear de condiciones atómicas y simples condiciones más complejas.
+
+* **Command Pattern**: Usado en Action para modelar el comportamiento de ejecución.
+
+* **Factory Pattern**: Para modelar la construcción de cada juego, teniendo una clase especializada en ese proceso complejo.
+
+* **Strategy Pattern**: Usado en las SimpleActions, donde cada una representa una estrategia de resolución distinta.
+
 ## Inicio de la aplicación
 
 Para iniciar la aplicación es necesario primero levantar el servidor y luego cada usuario podrá conectarse al mismo. En esta [página](https://github.com/lfrinaldi/template-tp-grupal/wiki/https://github.com/lfrinaldi/template-tp-grupal/wiki/Utilizaci%C3%B3n-cliente-servidor) hay un instructivo detallado de cómo realizar el proceso.
