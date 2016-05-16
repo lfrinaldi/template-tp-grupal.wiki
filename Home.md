@@ -2,20 +2,18 @@
 
 ## Análisis y Diseño
 
-En la primera versión se crearon clases para cada elemento y tipo de accion
+En la primera versión se crearon clases para cada elemento y tipo de acción. El diseño carecía de generalidad por lo que era complicado de extender a nuevos juegos:
 
-Version1 [Diagrama](https://drive.google.com/file/d/0B6TXb5L0Sl_zQlV3TW9EMW5kNjA)
+* Versión 1: [Diagrama](https://drive.google.com/file/d/0B6TXb5L0Sl_zQlV3TW9EMW5kNjA)
 
-Version2 [Diagrama](https://drive.google.com/file/d/0B2Nalyjx0ecTQVdfWDdKLTRUd1U)
+* Versión 2: [Diagrama](https://drive.google.com/file/d/0B2Nalyjx0ecTQVdfWDdKLTRUd1U)
 
-Version3 [Diagrama](https://drive.google.com/file/d/0B6TXb5L0Sl_zN2RyM3RobkNmenc)
+* Versión 3: [Diagrama](https://drive.google.com/file/d/0B6TXb5L0Sl_zN2RyM3RobkNmenc)
 
-Se generalizan los [objetos](https://github.com/lfrinaldi/template-tp-grupal/wiki/GameObject) y las [acciones](https://github.com/lfrinaldi/template-tp-grupal/wiki/Action).
-El [juego](https://github.com/lfrinaldi/template-tp-grupal/wiki/Game) tiene un escenario, que es un grafo (formado por el composite de GameObject)
-El juego tiene una lista de ComplexActions (formadas por implementaciones de SimpleActions)
+Luego el diseño evolucionó al estado actual. Se generalizaron los [objetos](https://github.com/lfrinaldi/template-tp-grupal/wiki/GameObject) y las [acciones](https://github.com/lfrinaldi/template-tp-grupal/wiki/Action), de modo que al momento de la construcción del [juego](https://github.com/lfrinaldi/template-tp-grupal/wiki/Game) se moldeen según las necesidades particulares del mismo.
 
-Version4 [Diagrama](https://drive.google.com/file/d/0B9dG5K3pduqrT2Z2bW5sMDhzS0k)
+* Versión 4: [Diagrama](https://drive.google.com/file/d/0B9dG5K3pduqrT2Z2bW5sMDhzS0k)
 
 ## Crear un juego nuevo
 
-Para la implementación de un nuevo juego ver el [Analisis del Temple Quest](https://github.com/lfrinaldi/template-tp-grupal/wiki/Analisis-del-Temple-Quest)
+Para la implementación de un nuevo juego ver el [Análisis del Temple Quest](https://github.com/lfrinaldi/template-tp-grupal/wiki/Analisis-del-Temple-Quest)
