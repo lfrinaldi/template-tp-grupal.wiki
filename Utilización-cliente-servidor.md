@@ -5,10 +5,13 @@
 Antes de que un usuario pueda iniciar un juego se debe levantar el servidor:
 
 * Ejecutar el archivo Server.java
+
    => Welcome MainServer
+
    => Please enter command (type exit to finish server):
 
 * Ingresar el comando "load game <_Nombre del juego_>"
+
    => <_Nombre del juego_> loaded and listening on port <_Número de puerto_>
 
 ### Start Client
