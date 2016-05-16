@@ -1,0 +1,3 @@
+Cada [juego]((https://github.com/lfrinaldi/template-tp-grupal/wiki/Game) tiene su propio GameBuilder donde se realiza el set up de [GameObjects](https://github.com/lfrinaldi/template-tp-grupal/wiki/GameObject) y [Actions](https://github.com/lfrinaldi/template-tp-grupal/wiki/Action) necesarios para que sea jugable.
+
+De esta forma cada juego queda encapsulado en un archivo .jar que luego puede ser ejecutado en tiempo de ejecución al momento en que el usuario requiere dicho juego.
