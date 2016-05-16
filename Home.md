@@ -2,11 +2,17 @@
 
 ## Análisis y Diseño
 
+En la primera versión se crearon clases para cada elemento y tipo de accion
+
 Version1 [Diagrama](https://drive.google.com/file/d/0B6TXb5L0Sl_zQlV3TW9EMW5kNjA)
 
 Version2 [Diagrama](https://drive.google.com/file/d/0B2Nalyjx0ecTQVdfWDdKLTRUd1U)
 
 Version3 [Diagrama](https://drive.google.com/file/d/0B6TXb5L0Sl_zN2RyM3RobkNmenc)
+
+Se generalizan los objetos y las acciones.
+El juego tiene un escenario, que es un grafo (formado por el composite de GameObject)
+El juego tiene una lista de ComplexActions (formadas por implementaciones de SimpleActions)
 
 Version4 [Diagrama](https://drive.google.com/file/d/0B9dG5K3pduqrT2Z2bW5sMDhzS0k)
 
