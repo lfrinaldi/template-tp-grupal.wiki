@@ -18,15 +18,15 @@ Luego el diseño evolucionó al estado actual. Se generalizaron los [objetos](ht
 
 Esta es una lista de los patrones de diseño utilizados para la implementación de la aplicación:
 
-* **Composite Pattern**: Usado en GameObject para modelar las habitaciones, cajas, etc. que poseen una colección de otros GameObject. Usado en Action para modelar la relación ComplexAction - SimpleAction, de modo que una acción específica del juego se ejecute en pasos más simples y abstractos.
+* **[Composite Pattern](https://en.wikipedia.org/wiki/Composite_pattern)**: Usado en GameObject para modelar las habitaciones, cajas, etc. que poseen una colección de otros GameObject. Usado en Action para modelar la relación ComplexAction - SimpleAction, de modo que una acción específica del juego se ejecute en pasos más simples y abstractos.
 
-* **Specification Pattern**: Usado en las [Conditions](https://github.com/lfrinaldi/template-tp-grupal/wiki/Condition) para modelar las operaciones lógicas necesarias para encadenarlas y así crear de condiciones atómicas y simples condiciones más complejas.
+* **[Specification Pattern](https://en.wikipedia.org/wiki/Specification_pattern)**: Usado en las [Conditions](https://github.com/lfrinaldi/template-tp-grupal/wiki/Condition) para modelar las operaciones lógicas necesarias para encadenarlas y así crear de condiciones atómicas y simples condiciones más complejas.
 
-* **Command Pattern**: Usado en Action para modelar el comportamiento de ejecución.
+* **[Command Pattern](https://en.wikipedia.org/wiki/Command_pattern)**: Usado en Action para modelar el comportamiento de ejecución.
 
-* **Factory Pattern**: Para modelar la construcción de cada juego, teniendo una clase especializada en ese proceso complejo.
+* **[Factory Pattern](https://en.wikipedia.org/wiki/Factory_(object-oriented_programming))**: Para modelar la construcción de cada juego, teniendo una clase especializada en ese proceso complejo.
 
-* **Strategy Pattern**: Usado en las SimpleActions, donde cada una representa una estrategia de resolución distinta.
+* **[Strategy Pattern](https://en.wikipedia.org/wiki/Strategy_pattern)**: Usado en las SimpleActions, donde cada una representa una estrategia de resolución distinta.
 
 ## Inicio de la aplicación
 
