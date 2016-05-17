@@ -8,6 +8,7 @@ Por cada cambio que se desee hacer es importante crear un nuevo feature branch o
 
 Para evitar que muchos mergeen a master se creo una rama basada en master llamada **develop**.
 Solo cuando salga la release se va a mergear a master
+
 Hacer checkout del branch develop  - en el caso de que se quiera partir de la rama develop:
 
 ```sh
