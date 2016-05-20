@@ -31,6 +31,11 @@ Esta es una lista de los patrones de diseño utilizados para la implementación 
 ## Inicio de la aplicación
 
 Para iniciar la aplicación es necesario primero levantar el servidor y luego cada usuario podrá conectarse al mismo. En esta [página](https://github.com/lfrinaldi/template-tp-grupal/wiki/Utilizaci%C3%B3n-cliente-servidor) hay un instructivo detallado de cómo realizar el proceso.
+
 ## Crear un juego nuevo
 
 Para la implementación de un nuevo juego ver el [Análisis del Temple Quest](https://github.com/lfrinaldi/template-tp-grupal/wiki/Analisis-del-Temple-Quest)
+
+## Extensibilidad de la aplicación
+
+Ver [Impacto de implementación del Paso del Tiempo](https://github.com/lfrinaldi/template-tp-grupal/wiki/Impacto-de-implementaci%C3%B3n-del-Paso-del-Tiempo).
