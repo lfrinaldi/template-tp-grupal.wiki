@@ -9,3 +9,4 @@ Una ComplexCondition posee una colección de Conditions y éstas pueden ser de l
 * HasAttributeCondition
 * HasChildCondition
 * StateCondition
+* RandomCondition
